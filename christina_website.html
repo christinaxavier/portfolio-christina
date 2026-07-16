@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Narlely Christina Xavier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;0,6..96,900;1,6..96,400;1,6..96,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Great+Vibes:wght@400&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --dark:#493129;--plum:#8b597b;--plum-lt:#a87298;--rose:#efa3a0;
+  --peach:#ffdec7;--cream:#ffeedd;--cream2:#fff6ee;--text:#2e1a15;
+  --muted:#8a6058;--border:rgba(73,49,41,0.12);
+  --fh:'Bodoni Moda',Georgia,serif;--fb:'DM Sans',system-ui,sans-serif;--fs:'Great Vibes',cursive;
+}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--text);font-family:var(--fb);font-weight:300;overflow-x:hidden;font-size:15.5px;-webkit-font-smoothing:antialiased}
+.cursor{position:fixed;width:8px;height:8px;background:var(--plum);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:transform 0.1s}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.4rem 3.5rem;background:rgba(255,238,221,0.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.nav-logo{font-family:var(--fs);font-size:1.9rem;color:var(--dark);font-weight:400;letter-spacing:0.02em;line-height:1}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:0.7rem;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;transition:color 0.2s}
+.nav-links a:hover{color:var(--dark)}
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden}
+.hero-left{background:var(--dark);display:flex;flex-direction:column;justify-content:flex-end;padding:5rem 3.5rem 4rem;position:relative;overflow:hidden}
+.hero-left::before{content:'';position:absolute;top:-100px;right:-100px;width:340px;height:340px;border-radius:50%;background:rgba(139,89,123,0.18)}
+.hero-left::after{content:'';position:absolute;bottom:60px;left:-40px;width:180px;height:180px;border-radius:50%;background:rgba(239,163,160,0.1)}
+.hero-eyebrow{font-size:0.68rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,222,199,0.4);font-weight:500;margin-bottom:1.5rem}
+.hero-name{font-family:var(--fh);font-weight:900;font-size:clamp(3.2rem,5vw,5.5rem);line-height:0.95;letter-spacing:-0.02em;color:var(--cream)}
+.hero-name em{display:block;font-style:italic;font-weight:400;color:var(--rose);font-size:0.75em}
+.hero-role{margin-top:2rem;font-size:0.75rem;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,222,199,0.45);font-weight:400;border-top:1px solid rgba(255,222,199,0.12);padding-top:1.2rem}
+.scroll-hint{position:absolute;bottom:2rem;left:3.5rem;display:flex;align-items:center;gap:0.75rem;font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,222,199,0.7)}
+.scroll-line{width:40px;height:1px;background:rgba(255,222,199,0.6)}
+.hero-right{background:var(--peach);display:flex;flex-direction:column;justify-content:center;padding:7rem 3.5rem 4rem;position:relative;overflow:hidden}
+.hero-right::after{content:'';position:absolute;bottom:0;right:0;width:220px;height:220px;background:var(--rose);opacity:0.35;border-radius:50%;transform:translate(60px,60px)}
+.hero-right::before{content:'';position:absolute;top:4rem;right:3rem;width:120px;height:120px;border-radius:50%;border:1px solid rgba(73,49,41,0.1)}
+.hero-desc{font-size:1.08rem;line-height:2;color:var(--dark);font-weight:300;max-width:380px;position:relative;z-index:1}
+.hero-desc strong{font-weight:500}
+.hero-ctas{display:flex;flex-direction:column;gap:0.85rem;margin-top:2.5rem;align-items:flex-start;position:relative;z-index:1}
+.btn-dark{padding:0.85rem 2.2rem;background:var(--dark);color:var(--cream);font-family:var(--fb);font-size:0.75rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;border:none;cursor:pointer;text-decoration:none;transition:background 0.25s,transform 0.2s;display:inline-block}
+.btn-dark:hover{background:var(--plum);transform:translateX(4px)}
+.btn-ghost{font-size:0.75rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--dark);text-decoration:none;border-bottom:1px solid var(--dark);padding-bottom:2px;transition:opacity 0.2s}
+.btn-ghost:hover{opacity:0.5}
+.about{display:grid;grid-template-columns:auto 1fr;min-height:80vh}
+.about-sidebar{width:80px;background:var(--plum);display:flex;align-items:center;justify-content:center}
+.about-sidebar span{font-family:var(--fh);font-size:0.7rem;letter-spacing:0.25em;text-transform:uppercase;color:rgba(255,238,221,0.7);writing-mode:vertical-rl;transform:rotate(180deg)}
+.about-body{display:grid;grid-template-columns:1fr 1fr;background:var(--cream2)}
+.about-text{padding:6rem 4rem;border-right:1px solid var(--border)}
+.about-text .big-q{font-family:var(--fh);font-size:6rem;line-height:1;color:var(--rose);opacity:0.4;font-style:italic;font-weight:900;margin-bottom:-1.5rem}
+.about-text p{font-size:1.05rem;line-height:2;color:var(--muted);margin-bottom:1.2rem;font-family:'Nunito',sans-serif;font-weight:400;letter-spacing:0.01em}
+.about-text p strong{color:var(--dark);font-weight:700;font-family:'Nunito',sans-serif}
+.about-visual{background:var(--plum);display:flex;flex-direction:column;justify-content:flex-end;padding:4rem 3rem;position:relative;overflow:hidden}
+.about-visual::before{content:'';position:absolute;top:3rem;right:3rem;width:180px;height:180px;border-radius:50%;border:1px solid rgba(255,222,199,0.12)}
+.about-visual::after{content:'';position:absolute;top:4.5rem;right:4.5rem;width:110px;height:110px;border-radius:50%;border:1px solid rgba(255,222,199,0.08)}
+.about-quote{font-family:var(--fh);font-size:1.6rem;line-height:1.5;font-style:italic;color:var(--peach);font-weight:400;border-left:2px solid var(--rose);padding-left:1.5rem;position:relative;z-index:1}
+.about-quote-attr{margin-top:1rem;font-size:0.7rem;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,222,199,0.35);position:relative;z-index:1}
+.skills{background:var(--cream);padding:7rem 3.5rem}
+.skills-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:4rem;border-bottom:1px solid var(--border);padding-bottom:2rem}
+.skills-label{font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-bottom:0.6rem}
+.skills-title{font-family:var(--fh);font-size:clamp(2.2rem,4vw,3.5rem);font-weight:700;color:var(--dark);line-height:1.05;letter-spacing:-0.02em}
+.skills-title em{font-style:italic;font-weight:400;color:var(--plum)}
+.skills-count{font-family:var(--fh);font-size:4rem;font-weight:900;color:var(--rose);opacity:0.5;font-style:italic;line-height:1}
+.skills-list{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.skill-item{padding:2.5rem;border-right:1px solid var(--border);border-bottom:1px solid var(--border);position:relative;overflow:hidden;cursor:default;transition:background 0.35s}
+.skill-item:nth-child(3n){border-right:none}
+.skill-item:nth-last-child(-n+3){border-bottom:none}
+.skill-item:hover{background:var(--plum)}
+.skill-item:hover .sk-name{color:var(--cream)}
+.skill-item:hover .sk-desc{color:rgba(255,238,221,0.55)}
+.skill-item:hover .sk-num{color:rgba(255,238,221,0.08)}
+.sk-num{font-family:var(--fh);font-size:4rem;font-weight:900;font-style:italic;color:rgba(73,49,41,0.06);position:absolute;top:1rem;right:1.5rem;line-height:1;transition:color 0.35s}
+.sk-name{font-family:var(--fh);font-size:1.2rem;font-weight:700;color:var(--dark);margin-bottom:0.5rem;transition:color 0.35s;position:relative;z-index:1}
+.sk-desc{font-size:0.85rem;color:var(--muted);line-height:1.75;font-weight:300;transition:color 0.35s;position:relative;z-index:1}
+.experience{display:grid;grid-template-columns:1fr 1fr;min-height:70vh}
+.exp-left{background:var(--peach);padding:6rem 4rem}
+.exp-right{background:var(--cream2);padding:6rem 4rem;border-left:1px solid var(--border)}
+.exp-label{font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-bottom:0.6rem}
+.exp-title{font-family:var(--fh);font-size:clamp(2rem,3.5vw,3rem);font-weight:700;color:var(--dark);line-height:1.1;letter-spacing:-0.02em;margin-bottom:3rem}
+.exp-title em{font-style:italic;font-weight:400;color:var(--plum)}
+.tl{position:relative;padding-left:1.5rem}
+.tl::before{content:'';position:absolute;left:0;top:6px;bottom:0;width:1px;background:rgba(73,49,41,0.15)}
+.tl-item{margin-bottom:2.5rem;position:relative}
+.tl-dot{position:absolute;left:-1.88rem;top:6px;width:11px;height:11px;border-radius:50%;background:var(--plum);border:2px solid white;box-shadow:0 0 0 2px var(--plum)}
+.exp-right .tl-dot{background:var(--rose);border:2px solid white;box-shadow:0 0 0 2px var(--rose)}
+.tl-year{font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--plum);margin-bottom:5px;font-weight:500}
+.tl-title{font-family:var(--fh);font-size:1.05rem;font-weight:700;color:var(--dark);margin-bottom:3px}
+.tl-place{font-size:0.82rem;color:var(--muted);font-style:italic;margin-bottom:6px}
+.tl-desc{font-size:0.85rem;color:var(--muted);line-height:1.75;font-weight:300}
+.contact{display:grid;grid-template-columns:1fr 1fr;min-height:60vh}
+.contact-left{background:var(--dark);padding:6rem 4rem;display:flex;flex-direction:column;justify-content:space-between}
+.contact-label{font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,222,199,0.35);margin-bottom:0.6rem}
+.contact-title{font-family:var(--fh);font-size:clamp(2.5rem,5vw,4.5rem);font-weight:900;color:var(--cream);line-height:0.95;letter-spacing:-0.03em}
+.contact-title em{display:block;font-style:italic;font-weight:400;color:var(--rose)}
+.c-card{padding:1.4rem 0;border-bottom:1px solid rgba(255,222,199,0.08);display:flex;align-items:center;gap:1.2rem;text-decoration:none;color:var(--cream);transition:padding-left 0.2s}
+.c-card:hover{padding-left:8px}
+.c-icon{font-size:1.1rem;width:32px;height:32px;display:flex;align-items:center;justify-content:center;background:rgba(255,222,199,0.12);border-radius:50%;color:var(--rose);flex-shrink:0;font-style:normal}
+.c-lbl{font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,222,199,0.32);margin-bottom:3px}
+.c-val{font-size:0.9rem;font-weight:400}
+.contact-right{background:var(--rose);padding:6rem 4rem;display:flex;flex-direction:column;justify-content:space-between}
+.contact-right h3{font-family:var(--fs);font-size:2.4rem;color:var(--dark);font-weight:400;margin-bottom:0.5rem;line-height:1.1}
+.contact-right p{font-size:0.9rem;color:rgba(73,49,41,0.65);line-height:1.85;margin-bottom:2.5rem;font-weight:300}
+.socials{display:flex;flex-direction:column;gap:0.4rem}
+.soc-link{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.2rem;background:rgba(73,49,41,0.07);text-decoration:none;color:var(--dark);font-size:0.8rem;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;border:1px solid transparent;transition:all 0.2s}
+.soc-link:hover{background:var(--dark);color:var(--cream)}
+.soc-arrow{transition:transform 0.2s;font-weight:700;font-size:1rem}
+.soc-link:hover .soc-arrow{transform:translateX(4px)}
+footer{background:var(--dark);padding:1.8rem 3.5rem;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,222,199,0.08)}
+.footer-name{font-family:var(--fs);font-size:1.6rem;color:rgba(255,238,221,0.45);line-height:1}
+.footer-copy{font-size:0.68rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,238,221,0.2)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 0.8s ease,transform 0.8s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal-left{opacity:0;transform:translateX(-28px);transition:opacity 0.8s ease,transform 0.8s ease}
+.reveal-left.visible{opacity:1;transform:none}
+@media(max-width:900px){
+  nav{padding:1.2rem 1.5rem}
+  .nav-links{display:none}
+  .hero{grid-template-columns:1fr}
+  .hero-left{padding:6rem 1.5rem 3rem;min-height:50vh}
+  .hero-right{padding:3rem 1.5rem 4rem}
+  .about{grid-template-columns:1fr}
+  .about-sidebar{width:100%;height:50px}
+  .about-sidebar span{writing-mode:horizontal-tb;transform:none}
+  .about-body{grid-template-columns:1fr}
+  .about-text{padding:3rem 1.5rem;border-right:none;border-bottom:1px solid var(--border)}
+  .about-visual{padding:3rem 1.5rem;min-height:280px}
+  .skills{padding:4rem 1.5rem}
+  .skills-list{grid-template-columns:1fr}
+  .skill-item{border-right:none}
+  .skill-item:nth-last-child(-n+3){border-bottom:1px solid var(--border)}
+  .skill-item:last-child{border-bottom:none}
+  .experience,.contact{grid-template-columns:1fr}
+  .exp-left,.exp-right,.contact-left,.contact-right{padding:4rem 1.5rem}
+  .exp-right{border-left:none;border-top:1px solid var(--border)}
+  footer{flex-direction:column;gap:0.5rem;text-align:center;padding:1.5rem}
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<nav>
+  <div class="nav-logo">Christina</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Journey</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Personal Portfolio · 2026</div>
+    <h1 class="hero-name">
+      Narlely<br/>Christina
+      <em>Xavier</em>
+    </h1>
+    <p class="hero-role">BSc Computer Science &nbsp;·&nbsp; Mumbai, India</p>
+    <div class="scroll-hint"><div class="scroll-line"></div>Scroll to explore</div>
+  </div>
+  <div class="hero-right">
+    <p class="hero-desc reveal">
+      I'm a <strong>Computer Science student at Mithibai College</strong> with hands-on experience in mobile app development and a growing passion for <strong>machine learning and data science</strong>.<br/><br/>
+      I love building practical solutions and am always eager to grow through real-world projects and meaningful opportunities.
+    </p>
+    <div class="hero-ctas reveal">
+      <a href="#contact" class="btn-dark">Get in Touch</a>
+      <a href="#skills" class="btn-ghost">Explore my work &#8595;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="about-sidebar"><span>About Me</span></div>
+  <div class="about-body">
+    <div class="about-text reveal">
+      <div class="big-q">"</div>
+      <p>Hello! I'm <strong>Narlely Christina Xavier</strong>, a Computer Science student based in <strong>Mumbai, India</strong>. I specialise in mobile app development and care deeply about building technology that makes everyday life easier.</p>
+      <p>Currently in my <strong>3rd year at Mithibai College</strong>, pursuing a BSc in Computer Science (expected graduation: 2027). I'm exploring machine learning and data science as I work toward a career as a software developer.</p>
+      <p>Beyond code, I enjoy organising events and connecting with people — I've hosted college fests and love the energy of bringing communities together.</p>
+    </div>
+    <div class="about-visual reveal">
+      <blockquote class="about-quote">"The best way to predict the future is to create it."</blockquote>
+      <p class="about-quote-attr">— a line that drives me</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills">
+  <div class="skills-header reveal">
+    <div>
+      <div class="skills-label">What I bring</div>
+      <h2 class="skills-title">Skills &amp;<br/><em>Expertise</em></h2>
+    </div>
+    <div class="skills-count">06</div>
+  </div>
+  <div class="skills-list">
+    <div class="skill-item reveal">
+      <div class="sk-num">01</div>
+      <div class="sk-name">Mobile Development</div>
+      <div class="sk-desc">Flutter & Dart for building cross-platform apps — from intuitive UI design to full feature implementation.</div>
+    </div>
+    <div class="skill-item reveal">
+      <div class="sk-num">02</div>
+      <div class="sk-name">Backend & Database</div>
+      <div class="sk-desc">Firebase (Realtime DB, Authentication, Cloud Storage) and SQL for robust, scalable backends.</div>
+    </div>
+    <div class="skill-item reveal">
+      <div class="sk-num">03</div>
+      <div class="sk-name">Programming</div>
+      <div class="sk-desc">Python, Java, Dart, and SQL — a versatile toolkit for solving problems across domains.</div>
+    </div>
+    <div class="skill-item reveal">
+      <div class="sk-num">04</div>
+      <div class="sk-name">Web Development</div>
+      <div class="sk-desc">HTML & CSS for crafting clean, structured, and visually appealing web interfaces.</div>
+    </div>
+    <div class="skill-item reveal">
+      <div class="sk-num">05</div>
+      <div class="sk-name">AI &amp; Data Science</div>
+      <div class="sk-desc">Actively learning Machine Learning and Data Science — applying AI tools to real-world use cases.</div>
+    </div>
+    <div class="skill-item reveal">
+      <div class="sk-num">06</div>
+      <div class="sk-name">Soft Skills</div>
+      <div class="sk-desc">Event organisation, public hosting, team coordination, and strong communication — the human side of tech.</div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="experience">
+  <div class="exp-left">
+    <div class="reveal">
+      <div class="exp-label">Where I've been</div>
+      <h2 class="exp-title">Academic<br/><em>Journey</em></h2>
+    </div>
+    <div class="tl reveal">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2024 – Present</div>
+        <div class="tl-title">BSc Computer Science</div>
+        <div class="tl-place">Mithibai College · Mumbai</div>
+        <div class="tl-desc">3rd year student with a focus on software development, mobile apps, and an emerging interest in machine learning and data science. Expected graduation: 2027.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">Certification</div>
+        <div class="tl-title">AI & Machine Learning</div>
+        <div class="tl-place">Online Learning · In Progress</div>
+        <div class="tl-desc">Exploring AI tools, data science fundamentals, and how to apply ML concepts to practical projects.</div>
+      </div>
+    </div>
+  </div>
+  <div class="exp-right">
+    <div class="reveal">
+      <div class="exp-label">What I've done</div>
+      <h2 class="exp-title">Work &amp;<br/><em>Projects</em></h2>
+    </div>
+    <div class="tl reveal">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2024</div>
+        <div class="tl-title">Club Management Committee App</div>
+        <div class="tl-place">Personal Project · Flutter · Dart · Firebase</div>
+        <div class="tl-desc">Designed and developed a cross-platform mobile app to streamline club management at college — featuring member registration, event scheduling, announcements, and Firebase authentication.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2024</div>
+        <div class="tl-title">Event Organiser & Host</div>
+        <div class="tl-place">Mithibai College Fest · Mumbai</div>
+        <div class="tl-desc">Served on the college fest organising committee — hosted a live event, managing stage coordination, scheduling, and audience engagement for a smooth and memorable experience.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">Ongoing</div>
+        <div class="tl-title">Aspiring Software Developer</div>
+        <div class="tl-place">Open to Internships & Opportunities</div>
+        <div class="tl-desc">Actively seeking internships and real-world projects to grow as a developer and make a meaningful impact through technology.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="contact-left">
+    <div class="reveal-left">
+      <div class="contact-label">Say hello</div>
+      <h2 class="contact-title">Let's<br/><em>Connect</em></h2>
+    </div>
+    <div class="reveal-left">
+      <a href="mailto:christina.xavier04@gmail.com" class="c-card">
+        <span class="c-icon">@</span>
+        <div><div class="c-lbl">Email</div><div class="c-val">christina.xavier04@gmail.com</div></div>
+      </a>
+      <div class="c-card">
+        <span class="c-icon">&#x2316;</span>
+        <div><div class="c-lbl">Location</div><div class="c-val">Mumbai, India</div></div>
+      </div>
+      <div class="c-card">
+        <span class="c-icon">&#x2756;</span>
+        <div><div class="c-lbl">College</div><div class="c-val">Mithibai College, Mumbai</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="contact-right">
+    <div class="reveal">
+      <h3>Find me online</h3>
+      <p>I'd love to connect, collaborate, or just have a conversation about ideas, projects, and opportunities that matter.</p>
+      <div class="socials">
+        <a href="https://linkedin.com/in/christina-xavier-907066341" class="soc-link" target="_blank">LinkedIn <span class="soc-arrow">&#8594;</span></a>
+        <a href="mailto:christina.xavier04@gmail.com" class="soc-link">Email Me <span class="soc-arrow">&#8594;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-name">Christina Xavier</div>
+</footer>
+
+<script>
+  const cur = document.getElementById('cursor');
+  document.addEventListener('mousemove', e => {
+    cur.style.left = e.clientX + 'px';
+    cur.style.top = e.clientY + 'px';
+  });
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach((e,i) => {
+      if(e.isIntersecting){
+        e.target.style.transitionDelay = (i * 0.07) + 's';
+        e.target.classList.add('visible');
+      }
+    });
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal,.reveal-left').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
